@@ -1,0 +1,16 @@
+Requirements:
+
+- A modern web browser (Google Chrome, Microsoft Edge, Firefox, etc.)
+- Stable internet connection (for loading external resources)
+
+Technologies Used:
+
+- HTML5
+- CSS3 (Flexbox, Grid for layout)
+- JavaScript (for interactivity)
+
+Optional Dependencies (if enabled):
+
+- Google Fonts (for typography)
+- Font Awesome (for icons)
+- Bootstrap (for responsive design components)
